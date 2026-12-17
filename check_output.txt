@@ -1,0 +1,13 @@
+PC-90195. Expert review; these are local checks, not an official verdict.
+$ python3 -IBS submission/detect.py
+all 1,2 by 1,2 triples up to axis permutation: 3276 K>0: 1500
+omission 1 misses a logical class
+omission 2 misses a logical class
+omission 3 misses a logical class
+$ python3 -IBS submission/peel.py
+11969 local hypotheses met; full polynomial identities pass
+counts by (inner depth budget,outer rounds) [((1, 0), 904), ((1, 1), 898), ((1, 2), 2071), ((1, 3), 1554), ((1, 4), 512), ((2, 0), 2070), ((2, 1), 1122), ((2, 2), 414), ((2, 3), 1410), ((2, 4), 1014)]
+shortening the good-center radius by one fails on a square diagonal
+$ python3 -IBS submission/ball.py
+path pairs: full-radius checks passed 849
+radius one fails 849 first example (2, (0,), (0,))
